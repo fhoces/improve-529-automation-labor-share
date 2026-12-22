@@ -1,0 +1,11 @@
+Second check, 22 December 2026: one change at a time in a copy of code/. Net effect of Figure 7, composition effect, printed numbers equal.
+none | net -0.271413 comp -0.046012 | 90 of 90
+lags by row, not by calendar year | net -0.271413 comp -0.046012 | 90 of 90
+regressions unweighted | net 0.256475 comp -0.129118 | 12 of 90
+standard deviation unweighted | net -0.271413 comp -0.046012 | 63 of 90
+no country by cycle terms | net -0.280451 comp -0.045793 | 46 of 90
+no country trends | net -0.301358 comp -0.038217 | 34 of 90
+predictions only on regression rows | net -0.281067 comp -0.046012 | 75 of 90
+VA share for final demand over all rows | net -0.271451 comp -0.046012 | 87 of 90
+Portugal: common number of years | net -0.271412 comp -0.046011 | 90 of 90
+country weights equal | net -0.258711 comp -0.033310 | 87 of 90

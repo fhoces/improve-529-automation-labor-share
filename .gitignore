@@ -1,0 +1,6 @@
+__pycache__/
+*.pdf
+*.zip
+*.dta
+improved/inputs/package/
+improved/out/predictions_within.pkl

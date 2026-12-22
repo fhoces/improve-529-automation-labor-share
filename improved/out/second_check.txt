@@ -1,0 +1,11 @@
+rows used in the twelve regressions: {15520}
+Figure 7: own -0.140528 sup -0.009915 cus -0.060236 agg -0.014722 composition -0.046012 net -0.271413
+Figure 5, employment: own -0.221957 sup 0.353238 cus 0.050546 agg 0.300654 net 0.482481
+Figure 5, hours: own -0.215366 sup 0.398456 cus 0.085312 agg 0.268184 net 0.536586
+Table 10, industry cells equal at the printed digits: 56 of 56
+--- the same in double precision
+rows used in the twelve regressions: {15520}
+Figure 7: own -0.140528 sup -0.009915 cus -0.060236 agg -0.014722 composition -0.046012 net -0.271413
+Figure 5, employment: own -0.221957 sup 0.353238 cus 0.050546 agg 0.300654 net 0.482481
+Figure 5, hours: own -0.215366 sup 0.398456 cus 0.085312 agg 0.268184 net 0.536586
+Table 10, industry cells equal at the printed digits: 56 of 56

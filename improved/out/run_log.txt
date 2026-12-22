@@ -1,0 +1,7 @@
+rows kept 18175 | rows per regression 15,520 in all twelve | industries per country and year: [27, 28]
+72 of 72 equal at the printed digits
+
+cells 531 | largest sum of share changes within a country: 2.3e-16, Portugal 0.0030
+90 of 90 equal at the printed digits
+
+main number -0.271413 against -0.271: within 0.001: True; within 4 percent: True

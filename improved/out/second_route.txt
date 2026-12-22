@@ -1,0 +1,1 @@
+24 coefficient sums, largest difference between the two routes: 7.1e-13

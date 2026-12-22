@@ -1,0 +1,4 @@
+none: net -0.271413, rule passed, 90 of 90 equal
+composition effect left out: net -0.225401, rule failed, 89 of 90 equal
+composition shares over the whole economy: stopped in 02_between.py: STOP: share changes do not sum to zero within countries: 0.5161750573726656
+real in place of nominal value added in final demand: net -0.223724, rule failed, 87 of 90 equal

@@ -1,0 +1,100 @@
+outcome,term,what,value
+Employment,own,coefficient,-0.9512187700597672
+Employment,own,se,0.14387329192671808
+Employment,sup,coefficient,0.9709560060348434
+Employment,sup,se,0.22321116935153415
+Employment,cus,coefficient,0.0968607497718198
+Employment,cus,se,0.12823671042941634
+Employment,industry,R2,0.28027964509245584
+Employment,industry,N,15520.0
+Employment,industry,rank,128.0
+Employment,industry,clusters,530.0
+Employment,agg,coefficient,0.6327425654717979
+Employment,agg,se,0.07327351530871112
+Employment,aggregate,R2,0.2269839266211281
+Employment,aggregate,N,15520.0
+Employment,aggregate,rank,11.0
+Employment,aggregate,clusters,530.0
+Hours,own,coefficient,-0.8694376543187586
+Hours,own,se,0.1602550559421477
+Hours,sup,coefficient,1.0279611752789668
+Hours,sup,se,0.23727851844911918
+Hours,cus,coefficient,0.15915255398772704
+Hours,cus,se,0.15182414259160582
+Hours,industry,R2,0.25176092435759145
+Hours,industry,N,15520.0
+Hours,industry,rank,128.0
+Hours,industry,clusters,530.0
+Hours,agg,coefficient,0.5578910944491493
+Hours,agg,se,0.08332413661738397
+Hours,aggregate,R2,0.1940221917218521
+Hours,aggregate,N,15520.0
+Hours,aggregate,rank,11.0
+Hours,aggregate,clusters,530.0
+Wage bill,own,coefficient,-1.0518741970717589
+Wage bill,own,se,0.23321717789402818
+Wage bill,sup,coefficient,0.19599983497230378
+Wage bill,sup,se,0.31292226848769256
+Wage bill,cus,coefficient,-0.12113846257264416
+Wage bill,cus,se,0.20174734948281958
+Wage bill,industry,R2,0.427966179973032
+Wage bill,industry,N,15520.0
+Wage bill,industry,rank,128.0
+Wage bill,industry,clusters,530.0
+Wage bill,agg,coefficient,1.0834126636173105
+Wage bill,agg,se,0.026106482378469107
+Wage bill,aggregate,R2,0.4139932849677066
+Wage bill,aggregate,N,15520.0
+Wage bill,aggregate,rank,11.0
+Wage bill,aggregate,clusters,530.0
+Nominal value added,own,coefficient,-0.579240818910218
+Nominal value added,own,se,0.2009068237096004
+Nominal value added,sup,coefficient,0.375645190884871
+Nominal value added,sup,se,0.2907350393539761
+Nominal value added,cus,coefficient,-0.4098546249501155
+Nominal value added,cus,se,0.2432850077387968
+Nominal value added,industry,R2,0.31713063330908775
+Nominal value added,industry,N,15520.0
+Nominal value added,industry,rank,128.0
+Nominal value added,industry,clusters,530.0
+Nominal value added,agg,coefficient,1.029835266059463
+Nominal value added,agg,se,0.024395698367558855
+Nominal value added,aggregate,R2,0.2997088681773068
+Nominal value added,aggregate,N,15520.0
+Nominal value added,aggregate,rank,11.0
+Nominal value added,aggregate,clusters,530.0
+Real value added,own,coefficient,1.2433197401632368
+Real value added,own,se,0.39801974372246113
+Real value added,sup,coefficient,0.26912956075068434
+Real value added,sup,se,0.42614150687926927
+Real value added,cus,coefficient,0.252894364011592
+Real value added,cus,se,0.22144770170880482
+Real value added,industry,R2,0.14220379319820897
+Real value added,industry,N,15520.0
+Real value added,industry,rank,128.0
+Real value added,industry,clusters,530.0
+Real value added,agg,coefficient,0.906690203920228
+Real value added,agg,se,0.08362096553343977
+Real value added,aggregate,R2,0.10982152923424127
+Real value added,aggregate,N,15520.0
+Real value added,aggregate,rank,11.0
+Real value added,aggregate,clusters,530.0
+Labor share,own,coefficient,-0.5835881263519461
+Labor share,own,se,0.17128833234704163
+Labor share,sup,coefficient,-0.029312559584239728
+Labor share,sup,se,0.26915157779384113
+Labor share,cus,coefficient,-0.11046491728638552
+Labor share,cus,se,0.17828518219935618
+Labor share,industry,R2,0.06858885975292439
+Labor share,industry,N,15520.0
+Labor share,industry,rank,128.0
+Labor share,industry,clusters,530.0
+Labor share,agg,coefficient,0.07052155271224503
+Labor share,agg,se,0.024856554829028023
+Labor share,aggregate,R2,0.005716097067774317
+Labor share,aggregate,N,15520.0
+Labor share,aggregate,rank,11.0
+Labor share,aggregate,clusters,530.0
+all,tfp_own,sd before standardizing,2.5847107766147377
+all,tfp_sup,sd before standardizing,0.3180497184689841
+all,tfp_cus,sd before standardizing,0.35941361248508197

@@ -1,0 +1,5 @@
+file	address	folder in the package	date	sha256
+AutorSalomons_DataPrograms.zip	https://www.brookings.edu/wp-content/uploads/2018/03/AutorSalomons_DataPrograms.zip	(the package)	2026-12-22	f28f8a66ccbbd06c13ed1dff0d599de30164c841a85c7f1b033af2efc8a539c2
+package/data/KLEMS_b2008_clean.dta	https://www.brookings.edu/wp-content/uploads/2018/03/AutorSalomons_DataPrograms.zip	AutorSalomons_DataPrograms/data.zip	2026-12-22	5c21bcc735187d5498fa74e735cd214a6649f0c274e586e20a925e2837690ba4
+package/data/IO_weights.dta	https://www.brookings.edu/wp-content/uploads/2018/03/AutorSalomons_DataPrograms.zip	AutorSalomons_DataPrograms/data.zip	2026-12-22	79cfa15b20df4be6c8d608b8179e80faabf56d60a3db69485670859e22321f0a
+package/data/country_weights.dta	https://www.brookings.edu/wp-content/uploads/2018/03/AutorSalomons_DataPrograms.zip	AutorSalomons_DataPrograms/data.zip	2026-12-22	3f98eda97ed9c247926c0b16bfcaa5f5b27029424c051aabb6786956b0c75219

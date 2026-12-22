@@ -1,0 +1,91 @@
+item	column	ours	printed	difference	equal at the printed digits	page
+T9 own	Employment	-0.951219	-0.951	-0.000219	yes	38
+T9 own	Hours	-0.869438	-0.869	-0.000438	yes	38
+T9 own	Wage bill	-1.051874	-1.052	+0.000126	yes	38
+T9 own	Nominal value added	-0.579241	-0.579	-0.000241	yes	38
+T9 own	Real value added	1.243320	1.243	+0.000320	yes	38
+T9 own	Labor share	-0.583588	-0.584	+0.000412	yes	38
+T9 own se	Employment	0.143873	0.144	-0.000127	yes	38
+T9 own se	Hours	0.160255	0.160	+0.000255	yes	38
+T9 own se	Wage bill	0.233217	0.233	+0.000217	yes	38
+T9 own se	Nominal value added	0.200907	0.201	-0.000093	yes	38
+T9 own se	Real value added	0.398020	0.398	+0.000020	yes	38
+T9 own se	Labor share	0.171288	0.171	+0.000288	yes	38
+T9 supplier	Employment	0.970956	0.971	-0.000044	yes	38
+T9 supplier	Hours	1.027961	1.028	-0.000039	yes	38
+T9 supplier	Wage bill	0.196000	0.196	-0.000000	yes	38
+T9 supplier	Nominal value added	0.375645	0.376	-0.000355	yes	38
+T9 supplier	Real value added	0.269130	0.269	+0.000130	yes	38
+T9 supplier	Labor share	-0.029313	-0.029	-0.000313	yes	38
+T9 supplier se	Employment	0.223211	0.223	+0.000211	yes	38
+T9 supplier se	Hours	0.237279	0.237	+0.000279	yes	38
+T9 supplier se	Wage bill	0.312922	0.313	-0.000078	yes	38
+T9 supplier se	Nominal value added	0.290735	0.291	-0.000265	yes	38
+T9 supplier se	Real value added	0.426142	0.426	+0.000142	yes	38
+T9 supplier se	Labor share	0.269152	0.269	+0.000152	yes	38
+T9 customer	Employment	0.096861	0.097	-0.000139	yes	38
+T9 customer	Hours	0.159153	0.159	+0.000153	yes	38
+T9 customer	Wage bill	-0.121138	-0.121	-0.000138	yes	38
+T9 customer	Nominal value added	-0.409855	-0.410	+0.000145	yes	38
+T9 customer	Real value added	0.252894	0.253	-0.000106	yes	38
+T9 customer	Labor share	-0.110465	-0.110	-0.000465	yes	38
+T9 customer se	Employment	0.128237	0.128	+0.000237	yes	38
+T9 customer se	Hours	0.151824	0.152	-0.000176	yes	38
+T9 customer se	Wage bill	0.201747	0.202	-0.000253	yes	38
+T9 customer se	Nominal value added	0.243285	0.243	+0.000285	yes	38
+T9 customer se	Real value added	0.221448	0.221	+0.000448	yes	38
+T9 customer se	Labor share	0.178285	0.178	+0.000285	yes	38
+T9 industry R2	Employment	0.280280	0.280	+0.000280	yes	38
+T9 industry R2	Hours	0.251761	0.252	-0.000239	yes	38
+T9 industry R2	Wage bill	0.427966	0.428	-0.000034	yes	38
+T9 industry R2	Nominal value added	0.317131	0.317	+0.000131	yes	38
+T9 industry R2	Real value added	0.142204	0.142	+0.000204	yes	38
+T9 industry R2	Labor share	0.068589	0.069	-0.000411	yes	38
+T9 industry N	Employment	15520	15520	+0.000000	yes	38
+T9 industry N	Hours	15520	15520	+0.000000	yes	38
+T9 industry N	Wage bill	15520	15520	+0.000000	yes	38
+T9 industry N	Nominal value added	15520	15520	+0.000000	yes	38
+T9 industry N	Real value added	15520	15520	+0.000000	yes	38
+T9 industry N	Labor share	15520	15520	+0.000000	yes	38
+T9 aggregate	Employment	0.632743	0.633	-0.000257	yes	39
+T9 aggregate	Hours	0.557891	0.558	-0.000109	yes	39
+T9 aggregate	Wage bill	1.083413	1.083	+0.000413	yes	39
+T9 aggregate	Nominal value added	1.029835	1.030	-0.000165	yes	39
+T9 aggregate	Real value added	0.906690	0.907	-0.000310	yes	39
+T9 aggregate	Labor share	0.070522	0.071	-0.000478	yes	39
+T9 aggregate se	Employment	0.073274	0.073	+0.000274	yes	39
+T9 aggregate se	Hours	0.083324	0.083	+0.000324	yes	39
+T9 aggregate se	Wage bill	0.026106	0.026	+0.000106	yes	39
+T9 aggregate se	Nominal value added	0.024396	0.024	+0.000396	yes	39
+T9 aggregate se	Real value added	0.083621	0.084	-0.000379	yes	39
+T9 aggregate se	Labor share	0.024857	0.025	-0.000143	yes	39
+T9 aggregate R2	Employment	0.226984	0.227	-0.000016	yes	39
+T9 aggregate R2	Hours	0.194022	0.194	+0.000022	yes	39
+T9 aggregate R2	Wage bill	0.413993	0.414	-0.000007	yes	39
+T9 aggregate R2	Nominal value added	0.299709	0.300	-0.000291	yes	39
+T9 aggregate R2	Real value added	0.109822	0.110	-0.000178	yes	39
+T9 aggregate R2	Labor share	0.005716	0.006	-0.000284	yes	39
+T9 aggregate N	Employment	15520	15520	+0.000000	yes	39
+T9 aggregate N	Hours	15520	15520	+0.000000	yes	39
+T9 aggregate N	Wage bill	15520	15520	+0.000000	yes	39
+T9 aggregate N	Nominal value added	15520	15520	+0.000000	yes	39
+T9 aggregate N	Real value added	15520	15520	+0.000000	yes	39
+T9 aggregate N	Labor share	15520	15520	+0.000000	yes	39
+F5 employment	Direct	-0.221957	-0.222	+0.000043	yes	45
+F5 employment	Supplier	0.353238	0.353	+0.000238	yes	45
+F5 employment	Customer	0.050546	0.051	-0.000454	yes	45
+F5 employment	Final demand	0.300654	0.301	-0.000346	yes	45
+F5 employment	Net	0.482481	0.482	+0.000481	yes	45
+F5 hours	Direct	-0.215366	-0.215	-0.000366	yes	45
+F5 hours	Supplier	0.398456	0.398	+0.000456	yes	45
+F5 hours	Customer	0.085312	0.085	+0.000312	yes	45
+F5 hours	Final demand	0.268184	0.268	+0.000184	yes	45
+F5 hours	Net	0.536586	0.537	-0.000414	yes	45
+F7 labor share	Direct	-0.140528	-0.141	+0.000472	yes	50
+F7 labor share	Supplier	-0.009915	-0.010	+0.000085	yes	50
+F7 labor share	Customer	-0.060236	-0.060	-0.000236	yes	50
+F7 labor share	Final demand	-0.014722	-0.015	+0.000278	yes	50
+F7 labor share	Composition	-0.046012	-0.046	-0.000012	yes	50
+F7 labor share	Net	-0.271413	-0.271	-0.000413	yes	50
+T10 totals	Within	-0.225401	-0.225	-0.000401	yes	52
+T10 totals	Between	-0.046012	-0.046	-0.000012	yes	52

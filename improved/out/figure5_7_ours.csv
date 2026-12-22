@@ -1,0 +1,19 @@
+item,column,ours
+F5 employment,Direct,-0.221957
+F5 employment,Supplier,0.353238
+F5 employment,Customer,0.050546
+F5 employment,Final demand,0.300654
+F5 employment,Net,0.482481
+F5 hours,Direct,-0.215366
+F5 hours,Supplier,0.398456
+F5 hours,Customer,0.085312
+F5 hours,Final demand,0.268184
+F5 hours,Net,0.536586
+F7 labor share,Direct,-0.140528
+F7 labor share,Supplier,-0.009915
+F7 labor share,Customer,-0.060236
+F7 labor share,Final demand,-0.014722
+F7 labor share,Composition,-0.046012
+F7 labor share,Net,-0.271413
+T10 totals,Within,-0.225401
+T10 totals,Between,-0.046012
