@@ -5,8 +5,8 @@
 | Study | Is Automation Labor Share-Displacing? Productivity Growth, Employment, and the Labor Share |
 | Authors | David Autor and Anna Salomons, 2018 |
 | Version used | Brookings Papers on Economic Activity, Spring 2018, pages 1-87, https://www.brookings.edu/wp-content/uploads/2018/03/AutorSalomons_Text.pdf |
-| Census score before | 4 of 7: licensed software, needs Stata |
-| Census score after | 6 of 7: our translation of the authors' code runs from the processed data they posted, and the main number matches; marks "our translation" and "processed data" |
+| Census score before | 3 of 6: licensed software, needs Stata |
+| Census score after | 5 of 6: our translation of the authors' code runs from the processed data they posted, and the main number matches; marks "our translation" and "processed data" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and Claude Opus 5.6 (code, checks, report; a second agent on the same model for the second check), under the census project's improvement protocol |
 | Cost | 3.57 dollars at API list prices: 1.87 for the translation and its checks and 1.70 for the second check, both of 22 December |
@@ -15,7 +15,7 @@
 The authors posted their data and code, but the code needs Stata, a paid program. This work adds a Python translation of
 the code behind Figure 7, which runs on the authors' processed data without Stata. It gives -0.2714 log points a year for
 the net predicted effect of productivity growth on the aggregate labor share, against the published -0.271 (Figure 7,
-page 50), which moves the study from 4 to 6 of 7.
+page 50), which moves the study from 3 to 5 of 6.
 
 ## 2. What the authors published
 - **The Brookings page of the article**,
@@ -98,7 +98,7 @@ the second check, after the results.
   causal, or that the net effect is precise. The paper prints no standard error for the bars of Figure 7, and this work
   computes none. In Table 9 the supplier and customer estimates for the labor share are smaller than their standard errors.
 - It does not go behind the processed data. Productivity growth in other countries, the industry and country weights, the
-  input-output weights and the business cycle indicator arrive ready-made. No posted code builds them, which is why 7 of 7
+  input-output weights and the business cycle indicator arrive ready-made. No posted code builds them, which is why 6 of 6
   is not reached.
 - It does not translate the other tables and figures. Tables 7 and 8 use patent data the authors could not release.
 - It does not reproduce two numbers of the text on pages 50 and 51: "about 10 percent" and "6 percentage points" over the
