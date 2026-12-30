@@ -140,3 +140,7 @@ python3 test/second_check.py inputs/package/data
 - improved/ (the files of this work): `README.md`; `run_all.sh`; `code/`, the scripts and the printed numbers; `out/`, the
   choices, the results and the comparisons; `test/`, the second route, the test of the comparison and the second check;
   `inputs/SOURCES.tsv`, the list of files to download. The authors' package is at the address in section 7.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
